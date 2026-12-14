@@ -1,0 +1,30 @@
+{
+  "name": "studybuddy-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test src/services/authErrors.test.js src/services/authActions.test.js src/services/notificationPreferences.test.js src/services/studyPreferences.test.js src/utils/normalizeChatMarkdown.test.js src/utils/studyTools.test.js src/utils/settingsNavigation.test.js",
+    "test:auth": "node --test src/services/authErrors.test.js src/services/authActions.test.js",
+    "test:markdown": "node --test src/utils/normalizeChatMarkdown.test.js src/utils/studyTools.test.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.0",
+    "axios": "^1.7.9",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.18.7",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.7"
+  }
+}
